@@ -1,0 +1,68 @@
+filename,object_id,source,lighting,experiment1,experiment2,notes,path,width,height
+CardBoardBox.jpg,B_CardBoardBox,B,standard,1,0,,sample_dataset/CardBoardBox.jpg,3024,4032
+apple_dark.jpeg,A_apple,A,dark,0,1,,sample_dataset/apple_dark.jpeg,1536,2048
+apple_light.jpeg,A_apple,A,light,1,1,,sample_dataset/apple_light.jpeg,1536,2048
+book.jpg,B_book,B,standard,1,0,,sample_dataset/book.jpg,3024,4032
+book_dark.jpeg,A_book,A,dark,0,1,Check framing/viewpoint differences within pair; annotate visible target.,sample_dataset/book_dark.jpeg,1472,2048
+book_light.jpeg,A_book,A,light,1,1,Check framing/viewpoint differences within pair; annotate visible target.,sample_dataset/book_light.jpeg,1536,2048
+bottle.jpg,B_bottle,B,standard,1,0,,sample_dataset/bottle.jpg,3024,4032
+bracelet_dark.jpeg,A_bracelet,A,dark,0,1,Check framing/viewpoint differences within pair; annotate visible target.,sample_dataset/bracelet_dark.jpeg,1536,2048
+bracelet_light.jpeg,A_bracelet,A,light,1,1,Check framing/viewpoint differences within pair; annotate visible target.,sample_dataset/bracelet_light.jpeg,1536,2048
+calculator_dark.jpeg,A_calculator,A,dark,0,1,,sample_dataset/calculator_dark.jpeg,1536,2048
+calculator_light.jpeg,A_calculator,A,light,1,1,,sample_dataset/calculator_light.jpeg,1536,2048
+candle.jpg,B_candle,B,standard,1,0,,sample_dataset/candle.jpg,3024,4032
+cap.jpg,B_cap,B,standard,1,0,,sample_dataset/cap.jpg,3024,4032
+charger.jpg,B_charger,B,standard,1,0,Target whole set including cable/ring/pair.,sample_dataset/charger.jpg,3024,4032
+charger_dark.jpeg,A_charger,A,dark,0,1,Target whole set including cable/ring/pair.,sample_dataset/charger_dark.jpeg,1536,2048
+charger_light.jpeg,A_charger,A,light,1,1,Target whole set including cable/ring/pair.,sample_dataset/charger_light.jpeg,1536,2048
+deodorant.jpg,B_deodorant,B,standard,1,0,,sample_dataset/deodorant.jpg,3024,4032
+deodorantdifflightconditions.jpg,B_deodorant,B,alternate,0,0,Qualitative only: framing/background or angle differs.,sample_dataset/deodorantdifflightconditions.jpg,3024,4032
+deskchair.jpg,B_deskchair,B,standard,1,0,,sample_dataset/deskchair.jpg,3024,4032
+drinkcoaster.jpg,B_drinkcoaster,B,standard,1,0,,sample_dataset/drinkcoaster.jpg,3024,4032
+duck_dark.jpeg,A_duck,A,dark,0,1,,sample_dataset/duck_dark.jpeg,1536,2048
+duck_light.jpeg,A_duck,A,light,1,1,,sample_dataset/duck_light.jpeg,1536,2048
+earrings_dark.jpeg,A_earrings,A,dark,0,1,Target whole set including cable/ring/pair.,sample_dataset/earrings_dark.jpeg,1536,2048
+earrings_light.jpeg,A_earrings,A,light,1,1,Target whole set including cable/ring/pair.,sample_dataset/earrings_light.jpeg,1536,2048
+fakeplant.jpg,B_fakeplant,B,standard,1,0,Include visible plant and pot.,sample_dataset/fakeplant.jpg,3024,4032
+fork_dark.jpeg,A_fork,A,dark,0,1,Check framing/viewpoint differences within pair; annotate visible target.,sample_dataset/fork_dark.jpeg,1536,2048
+fork_light.jpeg,A_fork,A,light,1,1,Check framing/viewpoint differences within pair; annotate visible target.,sample_dataset/fork_light.jpeg,1536,2048
+fragrance.jpg,B_fragrance,B,standard,1,0,,sample_dataset/fragrance.jpg,3024,4032
+hairbrush_dark.jpeg,A_hairbrush,A,dark,0,1,Check framing/viewpoint differences within pair; annotate visible target.,sample_dataset/hairbrush_dark.jpeg,1536,2048
+hairbrush_light.jpeg,A_hairbrush,A,light,1,1,Check framing/viewpoint differences within pair; annotate visible target.,sample_dataset/hairbrush_light.jpeg,1536,2048
+hairspray.jpg,B_hairspray,B,standard,1,0,,sample_dataset/hairspray.jpg,3024,4032
+handcream.jpg,B_handcream,B,standard,1,0,,sample_dataset/handcream.jpg,3024,4032
+handgripper.jpg,B_handgripper,B,standard,1,0,,sample_dataset/handgripper.jpg,3024,4032
+headphones_dark.jpeg,A_headphones,A,dark,0,1,,sample_dataset/headphones_dark.jpeg,1536,2048
+headphones_light.jpeg,A_headphones,A,light,1,1,,sample_dataset/headphones_light.jpeg,1536,2048
+keys_dark.jpeg,A_keys,A,dark,0,1,Target whole set including cable/ring/pair.,sample_dataset/keys_dark.jpeg,1536,2048
+keys_light.jpeg,A_keys,A,light,1,1,Target whole set including cable/ring/pair.,sample_dataset/keys_light.jpeg,1536,2048
+lamp.jpg,B_lamp,B,standard,1,0,,sample_dataset/lamp.jpg,3024,4032
+lampdiffangle.jpg,B_lamp,B,alternate,0,0,Qualitative only: framing/background or angle differs.,sample_dataset/lampdiffangle.jpg,3024,4032
+laptop.jpg,B_laptop,B,standard,1,0,,sample_dataset/laptop.jpg,3024,4032
+lighter.jpg,B_lighter,B,standard,1,0,,sample_dataset/lighter.jpg,3024,4032
+mug_dark.jpeg,A_mug,A,dark,0,1,Check framing/viewpoint differences within pair; annotate visible target.,sample_dataset/mug_dark.jpeg,1536,2048
+mug_light.jpeg,A_mug,A,light,1,1,Check framing/viewpoint differences within pair; annotate visible target.,sample_dataset/mug_light.jpeg,1536,2048
+palette_dark.jpeg,A_palette,A,dark,0,1,Check framing/viewpoint differences within pair; annotate visible target.,sample_dataset/palette_dark.jpeg,1536,2048
+pallete_light.jpeg,A_palette,A,light,1,1,Check framing/viewpoint differences within pair; annotate visible target.,sample_dataset/pallete_light.jpeg,1536,2048
+parfume_dark.jpeg,A_parfume,A,dark,0,1,Check framing/viewpoint differences within pair; annotate visible target.,sample_dataset/parfume_dark.jpeg,1536,2048
+parfume_light.jpeg,A_parfume,A,light,1,1,Check framing/viewpoint differences within pair; annotate visible target.,sample_dataset/parfume_light.jpeg,1536,2048
+pen_dark.jpeg,A_pen,A,dark,0,1,,sample_dataset/pen_dark.jpeg,1536,2048
+pen_light.jpeg,A_pen,A,light,1,1,,sample_dataset/pen_light.jpeg,1536,2048
+pencilcase.jpg,B_pencilcase,B,standard,1,0,,sample_dataset/pencilcase.jpg,3024,4032
+picture_dark.jpeg,A_picture,A,dark,0,1,,sample_dataset/picture_dark.jpeg,1536,2048
+picture_light.jpeg,A_picture,A,light,1,1,,sample_dataset/picture_light.jpeg,1536,2048
+pills.jpg,B_pills,B,standard,1,0,,sample_dataset/pills.jpg,3024,4032
+pills_dark.jpeg,A_pills,A,dark,0,1,,sample_dataset/pills_dark.jpeg,1536,2048
+pills_light.jpeg,A_pills,A,light,1,1,,sample_dataset/pills_light.jpeg,1536,2048
+plushie_dark.jpeg,A_plushie,A,dark,0,1,Check framing/viewpoint differences within pair; annotate visible target.,sample_dataset/plushie_dark.jpeg,1536,2048
+plushie_light.jpeg,A_plushie,A,light,1,1,Check framing/viewpoint differences within pair; annotate visible target.,sample_dataset/plushie_light.jpeg,1536,2048
+rose_dark.jpeg,A_rose,A,dark,0,1,Check framing/viewpoint differences within pair; annotate visible target.,sample_dataset/rose_dark.jpeg,1536,2048
+rose_light.jpeg,A_rose,A,light,1,1,Check framing/viewpoint differences within pair; annotate visible target.,sample_dataset/rose_light.jpeg,1536,2048
+safetypins.jpg,B_safetypins,B,standard,1,0,"Target package, not individual pins.",sample_dataset/safetypins.jpg,4032,3024
+spray.jpg,B_spray,B,standard,1,0,,sample_dataset/spray.jpg,3024,4032
+spray_dark.jpeg,A_spray,A,dark,0,1,Check framing/viewpoint differences within pair; annotate visible target.,sample_dataset/spray_dark.jpeg,1536,2048
+spray_light.jpeg,A_spray,A,light,1,1,Check framing/viewpoint differences within pair; annotate visible target.,sample_dataset/spray_light.jpeg,1536,2048
+sunglasses.jpg,B_sunglasses,B,standard,1,0,,sample_dataset/sunglasses.jpg,3024,4032
+tablet.jpg,B_tablet,B,standard,1,0,Target tablet with cover.,sample_dataset/tablet.jpg,3024,4032
+tshirt.jpg,B_tshirt,B,standard,1,0,,sample_dataset/tshirt.jpg,3024,4032
+vaseline.jpg,B_vaseline,B,standard,1,0,,sample_dataset/vaseline.jpg,3024,4032

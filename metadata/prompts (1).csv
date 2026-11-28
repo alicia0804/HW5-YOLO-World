@@ -1,0 +1,46 @@
+object_id,general,specific,highly_specific,status
+A_apple,apple,red and yellow apple,round red and yellow apple with a stem,reviewed_visual
+A_book,book,pink paperback book,pink paperback book with a large black K,reviewed_visual
+A_bracelet,bracelet,beaded bracelet,blue and white beaded bracelet with a cord,reviewed_visual
+A_calculator,calculator,black calculator,black desktop calculator with red buttons,reviewed_visual
+A_charger,charger,black phone charger,black phone charger with a white cable,reviewed_visual
+A_duck,duck,blue duck figurine,small blue duck figurine with a beak,reviewed_visual
+A_earrings,earrings,heart shaped earrings,pair of red heart shaped earrings with metal hooks,reviewed_visual
+A_fork,fork,metal fork,silver metal fork with four tines,reviewed_visual
+A_hairbrush,hairbrush,pink hairbrush,pink hairbrush with dark bristles,reviewed_visual
+A_headphones,headphones,black headphones,black over ear headphones with padded ear cups,reviewed_visual
+A_keys,keys,set of keys,metal keys on a ring with a black headed key,reviewed_visual
+A_mug,mug,white mug,white ceramic mug with a curved handle,reviewed_visual
+A_palette,palette,eyeshadow palette,rectangular eyeshadow palette with bright multicolored pans,reviewed_visual
+A_parfume,perfume bottle,glass perfume bottle,square glass perfume bottle with amber liquid and clear cap,reviewed_visual
+A_pen,pen,red pen,red translucent retractable pen,reviewed_visual
+A_picture,picture,decorative picture tile,rectangular decorative picture tile showing a yellow tram,reviewed_visual
+A_pills,pill pack,tablet blister pack,rectangular blister pack with round white tablets,reviewed_visual
+A_plushie,stuffed toy,sloth stuffed toy,brown sloth stuffed toy with a cream belly,reviewed_visual
+A_rose,flower,red rose,red artificial rose with green leaves,reviewed_visual
+A_spray,spray bottle,nasal spray bottle,small nasal spray bottle with a white nozzle,reviewed_visual
+B_CardBoardBox,box,cardboard box,brown cardboard box with black lettering,reviewed_visual
+B_book,book,pink paperback book,pink paperback book with black cover lettering,reviewed_visual
+B_bottle,bottle,shaker bottle,translucent shaker bottle with a black lid,reviewed_visual
+B_candle,candle,jar candle,dark jar candle with a rectangular label,reviewed_visual
+B_cap,hat,baseball cap,dark baseball cap with a curved brim,reviewed_visual
+B_charger,charger,laptop charger,white laptop power adapter with a braided cable,reviewed_visual
+B_deodorant,deodorant,roll on deodorant,blue gray roll on deodorant with a white cap,reviewed_visual
+B_deskchair,chair,office chair,blue office chair with a white wheeled base,reviewed_visual
+B_drinkcoaster,coaster,drink coaster,round multicolored patterned drink coaster,reviewed_visual
+B_fakeplant,plant,potted plant,green trailing plant in a black pot,reviewed_visual
+B_fragrance,container,fragrance container,black cylindrical fragrance container with white lettering,reviewed_visual
+B_hairspray,spray can,dry shampoo spray can,white and blue dry shampoo spray can,reviewed_visual
+B_handcream,tube,hand cream tube,light blue hand cream tube with a screw cap,reviewed_visual
+B_handgripper,hand gripper,spring hand gripper,black hand gripper with two padded handles,reviewed_visual
+B_lamp,lamp,table lamp,table lamp with a striped shade and metal base,reviewed_visual
+B_laptop,laptop,silver laptop,closed silver laptop with a black Apple logo,reviewed_visual
+B_lighter,lighter,pocket lighter,small rectangular pocket lighter with a light colored body,reviewed_visual
+B_pencilcase,case,pencil case,dark zippered pencil case with a rounded shape,reviewed_visual
+B_pills,bottle,pill bottle,small dark pill bottle with a black cap,reviewed_visual
+B_safetypins,box,box of safety pins,transparent plastic box of safety pins with a blue label,reviewed_visual
+B_spray,spray bottle,trigger spray bottle,blue trigger spray bottle with a printed label,reviewed_visual
+B_sunglasses,glasses,sunglasses,dark sunglasses with rectangular lenses,reviewed_visual
+B_tablet,tablet,tablet in a case,tablet with a dark folding cover,reviewed_visual
+B_tshirt,shirt,red t shirt,red short sleeved t shirt on a hanger,reviewed_visual
+B_vaseline,jar,petroleum jelly jar,yellow labeled petroleum jelly jar with a light lid,reviewed_visual
