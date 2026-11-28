@@ -37,19 +37,7 @@ Evaluation metrics
 - Confidence score: Model score for a matched prediction; missed detections are recorded separately.
 - Intersection over Union (IoU): Overlap between predicted and ground-truth bounding boxes.
 - False positives: Predictions that do not match an intended target.
-Planned repository structure
-.
-├── README.md
-├── papers/                  
-├── dataset/
-│   ├── normal_light/
-│   └── dim_light/
-├── annotations/
-├── prompts.csv
-├── notebooks/
-├── results/
-├── figures/
-└── poster/
+
 Tools
 Planned tools: Python, Google Colab, pretrained YOLO-World, pandas and Matplotlib. Installation and execution instructions will be added once the implementation has been tested.
 Results
